@@ -1,0 +1,149 @@
+.main_tilte{margin: 10px 0;}
+.jobtype{    text-transform: capitalize;}
+.list-group.job-listings.text-left a div.job-info h4 {
+    margin: 0;
+    text-decoration: none;
+    color: #000;
+    background: #f1f1f1;
+    padding: 10px 15px;
+    font-size: 22px;
+    border-radius: 8px 8px 0 0;
+    font-weight: 500;
+}
+
+.list-group.job-listings.text-left a.list-group-item {
+    text-decoration: none;
+}
+
+.list-group.job-listings.text-left a div.job-info ul {
+    margin: 0;
+    padding: 12px 5px;
+}
+
+
+.list-group.job-listings.text-left a div.job-info ul li {
+    display: inline-block;
+    color: #000;
+    padding: 0 10px 0 25px;
+    position: relative;
+    font-size: 16px;
+}
+
+.list-group.job-listings.text-left a.list-group-item div.job-info {
+    border: 1px dotted  #ccc;
+    margin-bottom: 30px;
+    background: #fff;
+    box-shadow: 0 0 10px 0 rgb(0 0 0 / 20%);
+    border-radius: 8px;
+}
+
+.list-group.job-listings.text-left a div.job-info ul li:last-child {
+    border-right: none;
+}
+
+
+
+.list-group.job-listings.text-left a.list-group-item div.job-info:hover {
+    background: #EFEFEF !important;
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+.wrapper .search-input{
+  background: #fff;
+  width: 100%;
+  border-radius: 5px;
+  position: relative;
+  box-shadow: 0px 1px 5px 3px rgba(0,0,0,0.12);
+}
+
+.search-input input,.search-input select{
+  height: 55px;
+  width: 33%;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  padding: 0 60px 0 20px;
+  font-size: 18px;
+  box-shadow: 0px 1px 5px rgba(0,0,0,0.1);
+}
+
+.search-input.active input{
+  border-radius: 5px 5px 0 0;
+}
+
+.search-input .autocom-box{
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.search-input.active .autocom-box{
+  padding: 10px 8px;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.autocom-box li{
+  list-style: none;
+  padding: 8px 12px;
+  display: none;
+  width: 100%;
+  cursor: default;
+  border-radius: 3px;
+}
+
+.search-input.active .autocom-box li{
+  display: block;
+}
+.autocom-box li:hover{
+  background: #efefef;
+}
+
+.search-input .icon{
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  height: 55px;
+  width: 55px;
+  text-align: center;
+  line-height: 55px;
+  font-size: 20px;
+  color: #644bff;
+  cursor: pointer;
+}
+
+span.noselect{ cursor: pointer;}
+.row.job-listing-job-header {
+    margin: 10px 0;
+}
+span.noselect i {
+    display: none;
+    position: absolute;
+    top: 8px;
+    right: -5px;
+}
+span.noselect.shortactive i {
+     display: block;
+}
+
+span.noselect i.accesding {
+    display: block;
+}
+
+span.noselect.accesding i {
+    opacity: 1;
+}
+span.noselect {
+    padding: 0 15px 0 5px;
+    font-size: 20px;
+    font-weight: 600;
+    position: relative;
+    display: inline-flex;
+}
+
+.select2-container--default .select2-selection--single{border: unset !important;}
+ 
